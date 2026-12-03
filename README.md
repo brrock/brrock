@@ -19,11 +19,11 @@
 - [brrock/t3code-pi](https://github.com/brrock/t3code-pi) - agent maintained t3code fork with first class pi support 
 ### ⭐ Recent Stars
 
+- [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) - Run iOS apps without actually installing them!
+- [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated) - Enhancing your Spotify experience on iOS
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) - Open-source Grok Bot alternative with a virtual machine that bots can use
 - [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) - Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
-- [productdevbook/hamur](https://github.com/productdevbook/hamur) - Headless components for React, Vue, Svelte, Angular, Solid and Web Components. Write it once, run it six ways. Work in progress.
-- [kido-sh/kido](https://github.com/kido-sh/kido) - Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux
-- [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
 # My setup
 
 Arch Linux dual boot with Win11 pro
