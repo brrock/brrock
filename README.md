@@ -5,10 +5,10 @@
 
 ### 👷 Check out what I'm currently working on
 
+- [brrock/toktracker](https://github.com/brrock/toktracker) - Self-hosted, local-first dashboard for AI coding-agent usage across your devices.
 - [brrock/weave](https://github.com/brrock/weave) - Clean-room React node editor (n8n/React Flow-style), shipped as a shadcn registry
 - [brrock/BeautifulGo](https://github.com/brrock/BeautifulGo) - Agent skills for writing and reviewing simple, idiomatic Go, plus a drop-in golangci-lint config
 - [brrock/oj-builds](https://github.com/brrock/oj-builds) - Prebuilt Linux binaries of lovablelabs/oj on npm (@brrock/oj), e.g. for Vercel
-- [brrock/toktracker](https://github.com/brrock/toktracker) - Self-hosted, local-first dashboard for AI coding-agent usage across your devices.
 - [ewqerx/cloud](https://github.com/ewqerx/cloud) - 
 ### 🌱 My latest projects
 
@@ -19,11 +19,11 @@
 - [brrock/t3code-pi](https://github.com/brrock/t3code-pi) - agent maintained t3code fork with first class pi support 
 ### ⭐ Recent Stars
 
-- [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) - Run iOS apps without actually installing them!
-- [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated) - Enhancing your Spotify experience on iOS
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
-- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) - Open-source Grok Bot alternative with a virtual machine that bots can use
-- [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) - Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
+- [dolthub/dolt](https://github.com/dolthub/dolt) - Dolt – Git for Data
+- [nordstjernen-web/southstar-browser](https://github.com/nordstjernen-web/southstar-browser) - Southstar browser. A open source web browser with dual GPL 3&#43; or NSL license, made in Rust, written from scratch in 2026.
+- [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) - Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust &#43; GPUI. Local-first and beautifully designed.
+- [maitrungduc1410/vivari](https://github.com/maitrungduc1410/vivari) - Open-source MIT WebContainer alternative. Run Node, Bun and Python 100% in the browser: Node&#39;s real lib/, real npm/yarn/pnpm, Next.js 16 RSC, Vite, SvelteKit, SQLite and Postgres, plus a CDP step debugger. No server, no license fee.
+- [HeyPuter/gex](https://github.com/HeyPuter/gex) - run anything in the browser
 # My setup
 
 Arch Linux dual boot with Win11 pro
