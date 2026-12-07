@@ -7,8 +7,8 @@
 
 - [brrock/toktracker](https://github.com/brrock/toktracker) - Self-hosted, local-first dashboard for AI coding-agent usage across your devices.
 - [brrock/weave](https://github.com/brrock/weave) - Clean-room React node editor (n8n/React Flow-style), shipped as a shadcn registry
-- [brrock/BeautifulGo](https://github.com/brrock/BeautifulGo) - Agent skills for writing and reviewing simple, idiomatic Go, plus a drop-in golangci-lint config
 - [brrock/oj-builds](https://github.com/brrock/oj-builds) - Prebuilt Linux binaries of lovablelabs/oj on npm (@brrock/oj), e.g. for Vercel
+- [brrock/BeautifulGo](https://github.com/brrock/BeautifulGo) - Agent skills for writing and reviewing simple, idiomatic Go, plus a drop-in golangci-lint config
 - [ewqerx/cloud](https://github.com/ewqerx/cloud) - 
 ### 🌱 My latest projects
 
