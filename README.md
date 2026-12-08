@@ -19,11 +19,11 @@
 - [brrock/t3code-pi](https://github.com/brrock/t3code-pi) - agent maintained t3code fork with first class pi support 
 ### ⭐ Recent Stars
 
+- [whitecircle/halo](https://github.com/whitecircle/halo) - Halo is an open-source framework built by White Circle for training large language and multimodal models
 - [dolthub/dolt](https://github.com/dolthub/dolt) - Dolt – Git for Data
 - [nordstjernen-web/southstar-browser](https://github.com/nordstjernen-web/southstar-browser) - Southstar browser. A open source web browser with dual GPL 3&#43; or NSL license, made in Rust, written from scratch in 2026.
 - [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) - Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust &#43; GPUI. Local-first and beautifully designed.
 - [maitrungduc1410/vivari](https://github.com/maitrungduc1410/vivari) - Open-source MIT WebContainer alternative. Run Node, Bun and Python 100% in the browser: Node&#39;s real lib/, real npm/yarn/pnpm, Next.js 16 RSC, Vite, SvelteKit, SQLite and Postgres, plus a CDP step debugger. No server, no license fee.
-- [HeyPuter/gex](https://github.com/HeyPuter/gex) - run anything in the browser
 # My setup
 
 Arch Linux dual boot with Win11 pro
