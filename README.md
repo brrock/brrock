@@ -19,11 +19,11 @@
 - [brrock/t3code-pi](https://github.com/brrock/t3code-pi) - agent maintained t3code fork with first class pi support 
 ### ⭐ Recent Stars
 
+- [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) - 
+- [remay/tmf-hudl](https://github.com/remay/tmf-hudl) - Custom ROM for the Tesco Hudl 1 - Keep your Hudl working after 26th June 2020
 - [tiann/KernelSU](https://github.com/tiann/KernelSU) - A Kernel based root solution for Android
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You&#39;re in iOS.
 - [harlan-zw/riplh](https://github.com/harlan-zw/riplh) - Google Lighthouse scans that run 10x quicker and at the edge
-- [whitecircle/halo](https://github.com/whitecircle/halo) - Halo is an open-source framework built by White Circle for training large language and multimodal models
-- [dolthub/dolt](https://github.com/dolthub/dolt) - Dolt – Git for Data
 # My setup
 
 Arch Linux dual boot with Win11 pro
