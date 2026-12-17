@@ -19,7 +19,7 @@
 - [brrock/t3code-pi](https://github.com/brrock/t3code-pi) - agent maintained t3code fork with first class pi support 
 ### ⭐ Recent Stars
 
-- [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) - 
+- [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) - A lightweight, self-hosted workflow automation platform, an alternative to n8n
 - [remay/tmf-hudl](https://github.com/remay/tmf-hudl) - Custom ROM for the Tesco Hudl 1 - Keep your Hudl working after 26th June 2020
 - [tiann/KernelSU](https://github.com/tiann/KernelSU) - A Kernel based root solution for Android
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You&#39;re in iOS.
