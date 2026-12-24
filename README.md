@@ -19,11 +19,11 @@
 - [brrock/t3code-pi](https://github.com/brrock/t3code-pi) - agent maintained t3code fork with first class pi support 
 ### ⭐ Recent Stars
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
+- [davidpdrsn/blood-launcher](https://github.com/davidpdrsn/blood-launcher) - A keyboard launcher for macOS, written in Blood
 - [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) - A lightweight, self-hosted workflow automation platform, an alternative to n8n
 - [remay/tmf-hudl](https://github.com/remay/tmf-hudl) - Custom ROM for the Tesco Hudl 1 - Keep your Hudl working after 26th June 2020
 - [tiann/KernelSU](https://github.com/tiann/KernelSU) - A Kernel based root solution for Android
-- [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- [harlan-zw/riplh](https://github.com/harlan-zw/riplh) - Google Lighthouse scans that run 10x quicker and at the edge
 # My setup
 
 Arch Linux dual boot with Win11 pro
