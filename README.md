@@ -5,18 +5,18 @@
 
 ### 👷 Check out what I'm currently working on
 
+- [brrock/cool-11](https://github.com/brrock/cool-11) - A Material You look for Android 11 ROMs (LineageOS 18.1)
 - [brrock/toktracker](https://github.com/brrock/toktracker) - Self-hosted, local-first dashboard for AI coding-agent usage across your devices.
 - [brrock/weave](https://github.com/brrock/weave) - Clean-room React node editor (n8n/React Flow-style), shipped as a shadcn registry
 - [brrock/oj-builds](https://github.com/brrock/oj-builds) - Prebuilt Linux binaries of lovablelabs/oj on npm (@brrock/oj), e.g. for Vercel
 - [brrock/BeautifulGo](https://github.com/brrock/BeautifulGo) - Agent skills for writing and reviewing simple, idiomatic Go, plus a drop-in golangci-lint config
-- [ewqerx/cloud](https://github.com/ewqerx/cloud) - 
 ### 🌱 My latest projects
 
+- [brrock/cool-11](https://github.com/brrock/cool-11) - A Material You look for Android 11 ROMs (LineageOS 18.1)
 - [brrock/weave](https://github.com/brrock/weave) - Clean-room React node editor (n8n/React Flow-style), shipped as a shadcn registry
 - [brrock/BeautifulGo](https://github.com/brrock/BeautifulGo) - Agent skills for writing and reviewing simple, idiomatic Go, plus a drop-in golangci-lint config
 - [brrock/oj-builds](https://github.com/brrock/oj-builds) - Prebuilt Linux binaries of lovablelabs/oj on npm (@brrock/oj), e.g. for Vercel
 - [brrock/meowtils-modern](https://github.com/brrock/meowtils-modern) - Meowtils fully ported to 26.2 fabric with full feature support
-- [brrock/t3code-pi](https://github.com/brrock/t3code-pi) - agent maintained t3code fork with first class pi support 
 ### ⭐ Recent Stars
 
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
