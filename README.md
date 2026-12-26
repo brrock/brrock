@@ -19,11 +19,11 @@
 - [brrock/meowtils-modern](https://github.com/brrock/meowtils-modern) - Meowtils fully ported to 26.2 fabric with full feature support
 ### ⭐ Recent Stars
 
+- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [davidpdrsn/blood-launcher](https://github.com/davidpdrsn/blood-launcher) - A keyboard launcher for macOS, written in Blood
 - [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) - A lightweight, self-hosted workflow automation platform, an alternative to n8n
 - [remay/tmf-hudl](https://github.com/remay/tmf-hudl) - Custom ROM for the Tesco Hudl 1 - Keep your Hudl working after 26th June 2020
-- [tiann/KernelSU](https://github.com/tiann/KernelSU) - A Kernel based root solution for Android
 # My setup
 
 Arch Linux dual boot with Win11 pro
