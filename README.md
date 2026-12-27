@@ -19,11 +19,11 @@
 - [brrock/meowtils-modern](https://github.com/brrock/meowtils-modern) - Meowtils fully ported to 26.2 fabric with full feature support
 ### ⭐ Recent Stars
 
+- [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An OS for your agents. Pretty sloppy. Early alpha. Be careful.
+- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) - A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
+- [MarrowMC/lostcities](https://github.com/MarrowMC/lostcities) - Unofficial standalone Marrow port of McJtyMods/LostCities (26.4-13.0.1, MIT) in Blood for Minecraft 26.4.1
 - [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
-- [davidpdrsn/blood-launcher](https://github.com/davidpdrsn/blood-launcher) - A keyboard launcher for macOS, written in Blood
-- [ahm0xc/ChainOS](https://github.com/ahm0xc/ChainOS) - A lightweight, self-hosted workflow automation platform, an alternative to n8n
-- [remay/tmf-hudl](https://github.com/remay/tmf-hudl) - Custom ROM for the Tesco Hudl 1 - Keep your Hudl working after 26th June 2020
 # My setup
 
 Arch Linux dual boot with Win11 pro
