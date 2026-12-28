@@ -19,11 +19,11 @@
 - [brrock/meowtils-modern](https://github.com/brrock/meowtils-modern) - Meowtils fully ported to 26.2 fabric with full feature support
 ### ⭐ Recent Stars
 
+- [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
+- [combeng6th/DirtyInit](https://github.com/combeng6th/DirtyInit) - One-touch, universal root for Samsung devices as u:r:init:s0
 - [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An OS for your agents. Pretty sloppy. Early alpha. Be careful.
 - [everettjf/PocketNT](https://github.com/everettjf/PocketNT) - A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
 - [MarrowMC/lostcities](https://github.com/MarrowMC/lostcities) - Unofficial standalone Marrow port of McJtyMods/LostCities (26.4-13.0.1, MIT) in Blood for Minecraft 26.4.1
-- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
-- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 # My setup
 
 Arch Linux dual boot with Win11 pro
