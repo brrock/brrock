@@ -19,11 +19,11 @@
 - [brrock/meowtils-modern](https://github.com/brrock/meowtils-modern) - Meowtils fully ported to 26.2 fabric with full feature support
 ### ⭐ Recent Stars
 
+- [OrchardLinux/orchard](https://github.com/OrchardLinux/orchard) - Linux for the whole Apple A-series platform, iPads and iPhones from A5 to A13: device descriptions, kernel configs, firmware recipes and the build recipes the orchard command runs
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
 - [combeng6th/DirtyInit](https://github.com/combeng6th/DirtyInit) - One-touch, universal root for Samsung devices as u:r:init:s0
 - [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An OS for your agents. Pretty sloppy. Early alpha. Be careful.
-- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) - A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
-- [MarrowMC/lostcities](https://github.com/MarrowMC/lostcities) - Unofficial standalone Marrow port of McJtyMods/LostCities (26.4-13.0.1, MIT) in Blood for Minecraft 26.4.1
+- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) - Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows&#39; own translator. A user-mode NT kernel.
 # My setup
 
 Arch Linux dual boot with Win11 pro
