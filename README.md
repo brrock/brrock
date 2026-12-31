@@ -19,11 +19,11 @@
 - [brrock/meowtils-modern](https://github.com/brrock/meowtils-modern) - Meowtils fully ported to 26.2 fabric with full feature support
 ### ⭐ Recent Stars
 
+- [cgoinglove/thursday-agent](https://github.com/cgoinglove/thursday-agent) - Talk, and a team of bots does the work in a real browser, a shell and your files while she keeps talking. Open source, runs on your machine, on your ChatGPT plan or an OpenAI key. npx thursday-agent
 - [OrchardLinux/orchard](https://github.com/OrchardLinux/orchard) - Linux for the whole Apple A-series platform, iPads and iPhones from A5 to A13: device descriptions, kernel configs, firmware recipes and the build recipes the orchard command runs
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
 - [combeng6th/DirtyInit](https://github.com/combeng6th/DirtyInit) - One-touch, universal root for Samsung devices as u:r:init:s0
 - [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An OS for your agents. Pretty sloppy. Early alpha. Be careful.
-- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) - Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows&#39; own translator. A user-mode NT kernel.
 # My setup
 
 Arch Linux dual boot with Win11 pro
